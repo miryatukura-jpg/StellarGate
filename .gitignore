@@ -13,7 +13,6 @@
 stellargate.db*
 
 # ── Environment / secrets ─────────────────────────────────────────────────────
-.env
 # Live deployment secrets — never commit.
 deploy/stellargate.env
 
@@ -38,7 +37,6 @@ Thumbs.db
 .cursor/
 .claude/
 .idea/
-.vscode/
 
 # ── Test and coverage artifacts ───────────────────────────────────────────────
 proptest-regressions/
@@ -51,3 +49,4 @@ coverage/
 
 # ── Node modules (in case any tooling adds them) ──────────────────────────────
 node_modules/
+config.bat
